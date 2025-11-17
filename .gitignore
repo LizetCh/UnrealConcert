@@ -1,0 +1,40 @@
+# Unreal Engine 5 .gitignore
+# -------------------------
+
+# Binaries, Builds, Intermediate, and Saved folders
+Binaries/
+Build/
+Intermediate/
+DerivedDataCache/
+Saved/
+
+# Visual Studio and other IDE files
+.vs/
+*.VC.db
+*.sdf
+*.suo
+*.user
+*.ncb
+*.opensdf
+*.opendb
+*.sln # Consider if you want to track or ignore this based on project setup
+.idea/ # JetBrains Rider
+
+# Operating System specific files
+.DS_Store
+Thumbs.db
+*.bak
+
+# Log and temporary files
+*.log
+*.tmp
+*.pdb
+
+# Compiled object files
+*.obj
+*.o
+*.lo
+*.slo
+
+# Git LFS attributes (should be tracked)
+!.gitattributes
